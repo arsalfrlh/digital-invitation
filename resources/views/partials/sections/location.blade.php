@@ -55,7 +55,7 @@
             </div>
 
             <a
-                href="https://www.google.com/maps/search/?api=1&query=Rumah+Bapak+Soleh+Kampung+Gunung+Leutik+Batujajar+Bandung+Barat"
+                href="https://maps.app.goo.gl/ky1qnGcRaUZyPxVx6"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="button button--primary"
