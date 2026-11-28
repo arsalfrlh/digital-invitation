@@ -1,0 +1,279 @@
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .invitation-content {
+        max-width: 750px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .profile-card {
+        gap: 35px;
+        padding: 25px;
+    }
+
+    .profile-card__content h3 {
+        font-size: 32px;
+    }
+
+    .location-card__content {
+        flex-wrap: wrap;
+    }
+
+    .location-card__content .button {
+        margin-left: 68px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .invitation-content {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading__title {
+        font-size: 40px;
+    }
+
+    .section-heading__description {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+    /* Opening */
+
+    .hero-cover {
+        padding: 15px;
+    }
+
+    .hero-cover__content {
+        padding: 28px 18px;
+    }
+
+    .hero-cover__eyebrow {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .hero-cover__bismillah {
+        font-size: 25px;
+    }
+
+    .hero-cover__name {
+        font-size: 57px;
+    }
+
+    .hero-cover__description {
+        font-size: 11px;
+    }
+
+    /* Profile */
+
+    .profile-card {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 25px 20px;
+    }
+
+    .profile-card__image-wrapper {
+        max-width: 245px;
+    }
+
+    .profile-card__content h3 {
+        font-size: 35px;
+    }
+
+    .profile-card__content > p:last-child {
+        font-size: 11px;
+    }
+
+    /* Event */
+
+    .event-section {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .event-card {
+        padding: 30px 20px;
+    }
+
+    .event-card__date strong {
+        font-size: 76px;
+    }
+
+    /* Countdown */
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .countdown__item {
+        min-width: 50px;
+    }
+
+    .countdown__item strong {
+        font-size: 34px;
+    }
+
+    .countdown__separator {
+        font-size: 19px;
+    }
+
+    /* Location */
+
+    .location-card__map {
+        height: 280px;
+    }
+
+    .location-card__content {
+        display: grid;
+        grid-template-columns: 45px 1fr;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .location-card__icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .location-card__information h3 {
+        font-size: 23px;
+    }
+
+    .location-card__information p {
+        font-size: 10px;
+    }
+
+    .location-card__content .button {
+        grid-column: 1 / -1;
+        margin: 8px 0 0;
+        width: 100%;
+    }
+
+    /* Gallery */
+
+    .gallery-card {
+        padding: 10px;
+    }
+
+    .gallery-card__image img {
+        height: 320px;
+    }
+
+    /* Guestbook */
+
+    .guestbook-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .guestbook-card {
+        padding: 22px 17px;
+    }
+
+    .guest-message {
+        padding: 15px 12px;
+        gap: 10px;
+    }
+
+    .guest-message__avatar {
+        width: 35px;
+        height: 35px;
+    }
+
+    .guest-message__header strong {
+        font-size: 11px;
+    }
+
+    .guest-message__content > p {
+        font-size: 11px;
+    }
+
+    /* Closing */
+
+    .closing-section {
+        padding: 65px 20px 20px;
+    }
+
+    .closing-section h2 {
+        font-size: 48px;
+    }
+
+    /* Music Player */
+
+    .music-player {
+        right: 15px;
+        bottom: 15px;
+        padding: 8px 12px 8px 8px;
+        gap: 9px;
+    }
+
+    .music-player__button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .music-player__info strong {
+        font-size: 9px;
+    }
+
+    .music-player__info span {
+        font-size: 8px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 360px) {
+
+    .hero-cover__name {
+        font-size: 47px;
+    }
+
+    .hero-cover__bismillah {
+        font-size: 21px;
+    }
+
+    .countdown {
+        gap: 4px;
+    }
+
+    .countdown__item {
+        min-width: 43px;
+    }
+
+    .countdown__item strong {
+        font-size: 29px;
+    }
+
+    .countdown__item span {
+        font-size: 8px;
+    }
+
+}
